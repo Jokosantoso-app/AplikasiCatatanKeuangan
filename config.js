@@ -4,5 +4,5 @@
  *  Deploy -> Manage deployments -> Web app URL
  * ============================================================ */
 window.APP_CONFIG = {
-  API_URL: 'GANTI_DENGAN_URL_WEB_APP_ANDA/exec'
+  API_URL: 'https://script.google.com/macros/s/AKfycbz7EF7vioaDhFSUiubBTuSPOWm6WNnMUva9eNBTpIhRRp_WW-pbAvRv-bgteEXue7XU6g/exec'
 };
