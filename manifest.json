@@ -1,7 +1,7 @@
 {
-  "name": "Keuangan Saya",
-  "short_name": "Keuangan",
-  "description": "Pencatatan keuangan multi-rekening",
+  "name": "Keuangan Pribadi",
+  "short_name": "Catatan Keuangan",
+  "description": "Pencatatan Keuangan Joko Santoso",
   "lang": "id",
   "start_url": "./index.html",
   "scope": "./",
